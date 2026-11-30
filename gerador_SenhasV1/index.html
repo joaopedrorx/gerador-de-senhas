@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Senha Forte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Gere aqui a sua senha forte</h1>
+
+    <div class="campo-quantidade">
+      <label for="quantidade">Caracteres (mínimo 8):</label>
+      <input type="number" id="quantidade" value="8" min="8" max="64">
+    </div>
+
+    <div class="controles">
+      <button type="button" onclick="gerarSenha()">Gerar senha</button>
+      <input type="text" id="senha" placeholder="Senha" readonly>
+      <button type="button" onclick="copiar()">Copiar</button>
+    </div>
+
+    <div id="mensagem" class="mensagem" aria-live="polite"></div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
